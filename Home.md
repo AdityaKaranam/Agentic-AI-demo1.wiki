@@ -92,3 +92,9 @@ Sources
 [16] Amazon Bedrock Agents: Unlocking New Possibilities in Generative AI https://www.stormit.cloud/blog/amazon-bedrock-agents/
 [17] How do I use Lambda and Amazon SES to send email? - AWS re:Post https://repost.aws/knowledge-center/lambda-send-email-ses
 [18] Add a manual approval action to a stage - AWS CodePipeline https://docs.aws.amazon.com/codepipeline/latest/userguide/approvals.html
+
+
+
+
+Additional feature
+in the context of IAM roles give me 25 best practices, I want to use this as a source for my use case where I will have a user reach out to an Amazon Bedrock Agent for requested involving IAM permissions and use this best practices as a RAG
